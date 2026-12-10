@@ -2,6 +2,17 @@
 
 Application boutique réalisée par **ER-RAFIY Taha Amine** et **SAADEDDINE Zineb** avec **Nuxt 3**, **Vue 3** et **Tailwind CSS**, consommant l'API publique [Fake Store API](https://fakestoreapi.com/products).
 
+## Aperçu
+
+### Page d'accueil (`/`)
+![Page d'accueil 7anouty](screenshots/home.jpg)
+
+### Catalogue des produits (`/products`)
+![Catalogue des produits 7anouty](screenshots/products.jpg)
+
+### Détail d'un produit (`/products/:id`)
+![Détail d'un produit 7anouty](screenshots/product-details.jpg)
+
 ## Structure du projet
 
 ```text
