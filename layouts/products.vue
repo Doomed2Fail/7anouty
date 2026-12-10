@@ -40,7 +40,7 @@
           <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="#ffdf73" stroke="#9c6f00" stroke-width="1.5">
             <path d="M3 6h6l2 2h10v11H3V6z" />
           </svg>
-          <span>7anouty Explorer — C:\7anouty\Products</span>
+          <span>7anouty Explorer : C:\7anouty\Products</span>
         </div>
         <div class="flex items-center gap-1">
           <span class="xp-ctrl-btn">_</span>
@@ -131,7 +131,7 @@
           <path d="M11 5L6 9H2v6h4l5 4V5z" />
           <path d="M15.5 8.5a5 5 0 0 1 0 7" />
         </svg>
-        <span class="font-semibold">7anouty XP</span>
+        <span class="font-semibold">7anouty</span>
       </div>
     </footer>
   </div>

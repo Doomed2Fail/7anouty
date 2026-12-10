@@ -1,6 +1,6 @@
 <template>
   <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-    <!-- Classic XP Left Blue Sidebar Panel -->
+    <!-- Classic Left Blue Sidebar Panel -->
     <div class="rounded overflow-hidden border border-[#7ba2e7] bg-[#d6dff7]">
       <div
         class="px-3 py-2 font-bold text-xs text-[#215dc6] flex items-center justify-between"
@@ -23,28 +23,22 @@
           Lire About.txt
         </NuxtLink>
         <p class="pt-2 border-t border-[#b4c6ee] text-[11px] text-gray-700">
-          Nuxt 3 Edition · Windows XP Luna Theme
+          Nuxt 3 | TP 1
         </p>
       </div>
     </div>
 
     <!-- Main Welcome Panel -->
     <div class="md:col-span-2 bg-white border border-[#aca899] p-6">
-      <div class="flex items-center gap-3 pb-3 mb-4 border-b border-[#d4d0c8]">
-        <svg class="w-8 h-8 shrink-0" viewBox="0 0 24 24">
-          <path fill="#f25022" d="M1 3.5L10.5 2v9.5H1z" />
-          <path fill="#7fba00" d="M11.5 1.9L23 0v11.5H11.5z" />
-          <path fill="#00a4ef" d="M1 12.5h9.5V22L1 20.5z" />
-          <path fill="#ffb900" d="M11.5 12.5H23V24l-11.5-1.9z" />
-        </svg>
-        <div>
-          <h1 class="text-xl font-bold text-[#003399]">Bienvenue dans 7anouty XP</h1>
-          <p class="text-xs text-gray-600">TP 1 — Specialized Platform Development 2 (Nuxt 3)</p>
-        </div>
+      <div class="pb-3 mb-4 border-b border-[#d4d0c8]">
+        <h1 class="text-xl font-bold text-[#003399]">Bienvenue dans 7anouty</h1>
+        <p class="text-xs text-gray-600 mt-1">
+          Réalisé par <strong>ER-RAFIY Taha Amine</strong> et <strong>SAADEDDINE Zineb</strong>
+        </p>
       </div>
 
       <p class="text-sm text-gray-800 mb-4 leading-relaxed">
-        Bienvenue sur votre boutique e-commerce propulsée par <strong>Nuxt 3</strong> et habillée en véritable interface <strong>Windows XP</strong>.
+        Bienvenue sur votre boutique e-commerce propulsée par <strong>Nuxt 3</strong> dans le cadre du TP 1 (Specialized Platform Development 2).
       </p>
 
       <div class="bg-[#ffffe1] border border-[#aca899] p-3 text-xs mb-5 flex items-start gap-2">

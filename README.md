@@ -1,6 +1,6 @@
-# 7anouty — TP 1 Nuxt 3 (Windows XP Edition)
+# 7anouty : TP 1 Nuxt 3
 
-Application boutique réalisée avec **Nuxt 3**, **Vue 3** et **Tailwind CSS**, consommant l'API publique [Fake Store API](https://fakestoreapi.com/products), habillée avec un design **Windows XP (thème Luna Bleu)**.
+Application boutique réalisée par **ER-RAFIY Taha Amine** et **SAADEDDINE Zineb** avec **Nuxt 3**, **Vue 3** et **Tailwind CSS**, consommant l'API publique [Fake Store API](https://fakestoreapi.com/products).
 
 ## Structure du projet
 
