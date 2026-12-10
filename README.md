@@ -51,3 +51,7 @@ npm run dev
 ```
 
 Application accessible sur `http://localhost:3000`.
+
+## Auteurs 
+- ER-RAFIY TAHA AMINE
+- SAADEDDINE ZINEB
