@@ -1,5 +1,8 @@
 # 7anouty : TP 1 Nuxt 3
 
+**Application en ligne (Netlify) :** https://7anoutyy.netlify.app/  
+**Catalogue des produits :** https://7anoutyy.netlify.app/products
+
 Application boutique réalisée par **ER-RAFIY Taha Amine** et **SAADEDDINE Zineb** avec **Nuxt 3**, **Vue 3** et **Tailwind CSS**, consommant l'API publique [Fake Store API](https://fakestoreapi.com/products).
 
 ## Aperçu
