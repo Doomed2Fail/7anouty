@@ -1,11 +1,11 @@
-# TP 1 — Nuxt 3 (Windows XP Edition)
+# 7anouty — TP 1 Nuxt 3 (Windows XP Edition)
 
 Application boutique réalisée avec **Nuxt 3**, **Vue 3** et **Tailwind CSS**, consommant l'API publique [Fake Store API](https://fakestoreapi.com/products), habillée avec un design **Windows XP (thème Luna Bleu)**.
 
 ## Structure du projet
 
 ```text
-nuxt-tp-1/
+7anouty/
 ├── nuxt.config.ts              # Configuration Nuxt 3 & module Tailwind CSS
 ├── assets/
 │   └── css/

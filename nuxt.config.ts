@@ -5,7 +5,7 @@ export default defineNuxtConfig({
   modules: ['@nuxtjs/tailwindcss'],
   app: {
     head: {
-      title: 'Windows XP — Nuxt Store'
+      title: '7anouty — Windows XP'
     }
   }
 })

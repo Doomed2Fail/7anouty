@@ -8,7 +8,7 @@
       </NuxtLink>
       <NuxtLink to="/products" class="xp-desktop-icon">
         <span class="text-3xl leading-none mb-1">🛍️</span>
-        <span>Nuxt Store</span>
+        <span>7anouty</span>
       </NuxtLink>
       <NuxtLink to="/about" class="xp-desktop-icon">
         <span class="text-3xl leading-none mb-1">📄</span>
@@ -22,7 +22,7 @@
       <div class="xp-titlebar">
         <div class="flex items-center gap-2 font-bold text-sm">
           <span>🖥️</span>
-          <span>Nuxt Store — Windows XP</span>
+          <span>7anouty — Windows XP</span>
         </div>
         <div class="flex items-center gap-1">
           <span class="xp-ctrl-btn">_</span>
@@ -44,7 +44,7 @@
         <span class="text-gray-600 font-semibold">Address</span>
         <div class="xp-address-input flex items-center gap-2">
           <span>📁</span>
-          <span>C:\NuxtStore\Desktop</span>
+          <span>C:\7anouty\Desktop</span>
         </div>
         <NuxtLink to="/products" class="btn !py-0.5 !px-3">
           <span class="text-green-700 font-bold">▶</span> Go

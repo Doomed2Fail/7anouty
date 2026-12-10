@@ -7,7 +7,7 @@
 
     <div class="font-mono text-xs sm:text-sm space-y-3 text-gray-900 bg-[#fdfdfd] border border-[#d4d0c8] p-4">
       <p>========================================</p>
-      <p>  TP 1 — NUXT 3 (WINDOWS XP EDITION)</p>
+      <p>  7ANOUTY — TP 1 NUXT 3 (WINDOWS XP)</p>
       <p>========================================</p>
       <p>Notions du cours implémentées :</p>
       <p>- Routage automatique via le dossier pages/</p>

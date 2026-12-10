@@ -11,7 +11,7 @@
       </div>
       <div class="p-3 space-y-2 text-xs text-[#215dc6]">
         <NuxtLink to="/products" class="flex items-center gap-2 hover:underline font-semibold">
-          <span>🛍️</span> Ouvrir la boutique Products
+          <span>🛍️</span> Ouvrir 7anouty (Products)
         </NuxtLink>
         <NuxtLink to="/about" class="flex items-center gap-2 hover:underline">
           <span>📄</span> Lire About.txt
@@ -27,7 +27,7 @@
       <div class="flex items-center gap-3 pb-3 mb-4 border-b border-[#d4d0c8]">
         <span class="text-3xl">🪟</span>
         <div>
-          <h1 class="text-xl font-bold text-[#003399]">Bienvenue dans Nuxt Store XP</h1>
+          <h1 class="text-xl font-bold text-[#003399]">Bienvenue dans 7anouty XP</h1>
           <p class="text-xs text-gray-600">TP 1 — Specialized Platform Development 2 (Nuxt 3)</p>
         </div>
       </div>
