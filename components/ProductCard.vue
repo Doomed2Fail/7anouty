@@ -13,7 +13,7 @@
     </div>
 
     <NuxtLink :to="`/products/${product.id}`" class="btn w-full">
-      🔍 View details
+      View details
     </NuxtLink>
   </div>
 </template>

@@ -47,7 +47,7 @@
 
         <div class="pt-3 flex items-center gap-3">
           <NuxtLink to="/products" class="btn font-bold">
-            ⬅ Retour aux produits
+            &lt; Retour aux produits
           </NuxtLink>
         </div>
       </div>

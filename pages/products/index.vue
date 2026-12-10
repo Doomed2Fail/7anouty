@@ -3,7 +3,9 @@
     <!-- Explorer Folder Header -->
     <div class="flex items-center justify-between pb-3 mb-5 border-b border-[#d4d0c8]">
       <div class="flex items-center gap-2">
-        <span class="text-lg">📂</span>
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="#ffdf73" stroke="#9c6f00" stroke-width="1.5">
+          <path d="M3 6h6l2 2h10v11H3V6z" />
+        </svg>
         <h2 class="font-bold text-sm text-[#003399]">
           Catalogue des produits ({{ products?.length || 0 }} objets)
         </h2>
