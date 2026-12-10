@@ -13,7 +13,11 @@
       <span class="text-xs text-gray-500">Affichage : Miniatures</span>
     </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+    <div v-if="pending" class="py-16 text-center text-sm text-gray-600">
+      Chargement des produits...
+    </div>
+
+    <div v-else class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
       <div v-for="p in products" :key="p.id">
         <ProductCard :product="p" />
       </div>
@@ -26,6 +30,8 @@
     layout: 'products'
   })
 
-  // Récupérer les produits depuis l'API
-  const { data: products } = await useFetch('https://fakestoreapi.com/products')
+  // Charger côté client pour éviter le blocage SSR de FakeStore API sur Netlify
+  const { data: products, pending } = await useFetch('https://fakestoreapi.com/products', {
+    server: false
+  })
 </script>
