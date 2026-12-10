@@ -1,0 +1,42 @@
+# TP 1 — Nuxt 3 (Windows XP Edition)
+
+Application boutique réalisée avec **Nuxt 3**, **Vue 3** et **Tailwind CSS**, consommant l'API publique [Fake Store API](https://fakestoreapi.com/products), habillée avec un design **Windows XP (thème Luna Bleu)**.
+
+## Structure du projet
+
+```text
+nuxt-tp-1/
+├── nuxt.config.ts              # Configuration Nuxt 3 & module Tailwind CSS
+├── assets/
+│   └── css/
+│       └── tailwind.css        # Directives Tailwind & thème Windows XP
+├── layouts/
+│   ├── default.vue             # Layout par défaut (Home, About)
+│   └── products.vue            # Layout personnalisé pour les pages produits
+├── pages/
+│   ├── index.vue               # Route /
+│   ├── about.vue               # Route /about
+│   └── products/
+│       ├── index.vue           # Route /products
+│       └── [id].vue            # Route dynamique /products/:id
+└── components/
+    ├── ProductCard.vue         # Carte produit auto-importée
+    └── ProductDetails.vue      # Fiche détail produit auto-importée
+```
+
+## Notions couvertes
+
+- Routage automatique basé sur le dossier `pages/` et routes dynamiques `[id].vue` (`useRoute().params`)
+- Mises en page réutilisables avec `layouts/default.vue` et `layouts/products.vue` (`definePageMeta`)
+- Auto-import des composants dans `components/`
+- Récupération des données produits via `useFetch()`
+- Styling avec `@nuxtjs/tailwindcss` et `assets/css/tailwind.css`
+
+## Installation & lancement
+
+```bash
+npm install
+npm run dev
+```
+
+Application accessible sur `http://localhost:3000`.
